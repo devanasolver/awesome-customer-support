@@ -53,6 +53,7 @@ Chat widgets and omnichannel inboxes.
 
 Answer common questions. Hand off to a person when needed.
 
+- [bibinprathap/whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) ![stars](https://img.shields.io/github/stars/bibinprathap/whatsapp-chatbot?style=flat&label=%E2%98%85) - WhatsApp order-handling bot with SQLite carts and optional OpenAI extraction requiring a paid API key (by the author). _(MIT)_
 - [botpress/botpress](https://github.com/botpress/botpress) ![stars](https://img.shields.io/github/stars/botpress/botpress?style=flat&label=%E2%98%85) - Open-source platform for building conversational AI agents. _(MIT)_
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) ![stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=flat&label=%E2%98%85) - Framework for building search and RAG applications. _(Apache-2.0)_
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ![stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=flat&label=%E2%98%85) - RAG engine focused on deep document understanding. _(Apache-2.0)_
