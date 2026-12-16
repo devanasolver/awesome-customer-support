@@ -1,5 +1,13 @@
 [
   {
+    "repo": "bibinprathap/whatsapp-chatbot",
+    "category": "bot",
+    "description": "WhatsApp order-handling bot with SQLite carts and optional OpenAI extraction requiring a paid API key (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-16",
+    "last_commit": "2026-12-16"
+  },
+  {
     "repo": "botpress/botpress",
     "category": "bot",
     "description": "Open-source platform for building conversational AI agents.",
